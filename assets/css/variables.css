@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light;
+  --bg: #f8fafb; --surface: #ffffff; --soft: #f0f5f8; --text: #253449;
+  --muted: #56677a; --line: #dbe5eb; --accent: #2b7169; --accent-hover: #215c55;
+  --tint: #e8f4ef; --inverse: #ffffff; --panel-bg: #eef7f4; --shadow: 0 8px 32px #526d8010;
+  --blue: #edf4ff; --purple: #f3effb; --sand: #fbf5e9; --rose: #fff0ec;
+  --font: Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  --radius: 12px; --max: 1200px;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #141c18; --surface: #1c2620; --soft: #222e26; --text: #e8ede5;
+  --muted: #a7b5aa; --line: #344238; --accent: #a0c48e; --accent-hover: #c0dfa9;
+  --tint: #2c402d; --inverse: #14231a; --panel-bg: #222e26; --shadow: 0 8px 32px #00000012;
+  --blue: #24333f; --purple: #322c3d; --sand: #383326; --rose: #3b2c29;
+}

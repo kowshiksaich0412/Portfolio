@@ -1,0 +1,52 @@
+name: Deploy portfolio to GitHub Pages
+
+# Manual only. Run this workflow only after the owner explicitly authorizes publication.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate public website
+        run: python scripts/validate-site.py
+      - name: Validate JavaScript syntax
+        run: |
+          node --check assets/js/theme.js
+          node --check assets/js/main.js
+          node --check assets/js/project-filter.js
+      - name: Create public package
+        run: python scripts/prepare-deployment.py
+      - name: Upload public assets only
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: validate-and-package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

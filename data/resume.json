@@ -1,0 +1,65 @@
+{
+  "source": "Kowshik_Resume.pdf, supplied by the portfolio owner on 22 December 2026",
+  "contact": {
+    "email": "kowshiksaich@gmail.com",
+    "phone": "+91 85229 70650",
+    "phone_uri": "+918522970650",
+    "location": "Nellore, Andhra Pradesh, India"
+  },
+  "education": {
+    "institution": "Geethanjali Institute of Science and Technology (Autonomous), Nellore",
+    "university_affiliation": "Jawaharlal Nehru Technological University Anantapur, Ananthapuramu",
+    "degree": "Bachelor of Technology in CSE (Artificial Intelligence and Machine Learning)",
+    "duration": "September 2022 — April 2026",
+    "classification": "First Class with Distinction",
+    "cgpa": "8.38",
+    "percentage": "80.83",
+    "provisional_certificate": {
+      "source_filename": "Kowshik_Pc.jpeg",
+      "examination": "April 2026",
+      "issued": "23 July 2026",
+      "mode_of_study": "Regular",
+      "medium_of_instruction": "English",
+      "public_asset": null,
+      "privacy_note": "The original contains personal, family and academic identifiers. Only non-sensitive education facts are used; do not copy or publish the unredacted scan."
+    }
+  },
+  "experience": [
+    {
+      "id": "embrizon",
+      "organization": "Embrizon Technologies Pvt. Ltd.",
+      "role": "Machine Learning Intern",
+      "dates": "March 2026 — May 2026",
+      "summary": "Machine learning with Python, feature engineering and end-to-end model evaluation.",
+      "responsibilities": [
+        "Completed a Machine Learning with Python internship, including technical training and project implementation.",
+        "Developed and evaluated machine learning models using Python and scikit-learn.",
+        "Completed an end-to-end machine learning project involving feature engineering and model evaluation."
+      ]
+    },
+    {
+      "id": "prowork",
+      "organization": "Prowork Foundation",
+      "role": "Data Science Intern",
+      "dates": "December 2025 — March 2026",
+      "summary": "Structured-data preparation, exploratory analysis and predictive modeling with Python.",
+      "responsibilities": [
+        "Conducted data cleaning, preprocessing and exploratory data analysis on structured datasets.",
+        "Developed classification and predictive models using Python and scikit-learn.",
+        "Extracted actionable insights from data to support informed decision-making."
+      ]
+    },
+    {
+      "id": "iidt-blackbuck",
+      "organization": "IIDT & Blackbuck Engineers",
+      "role": "AI, Machine Learning & Deep Learning Intern",
+      "dates": "May 2025 — July 2025",
+      "summary": "A 120-hour internship covering AI, machine learning and deep learning workflows.",
+      "responsibilities": [
+        "Completed a 120-hour internship focused on Artificial Intelligence, Machine Learning and Deep Learning.",
+        "Developed and optimized machine learning models using Python, TensorFlow and scikit-learn.",
+        "Worked on data preprocessing, feature engineering and performance evaluation to improve model performance."
+      ]
+    }
+  ]
+}

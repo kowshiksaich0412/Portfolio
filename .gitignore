@@ -1,0 +1,25 @@
+# Secrets and private authoring material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private/
+source-documents/
+academic-reports/
+conversation-data/
+# Certificate originals must be reviewed/redacted before adding a public copy.
+private-certificates/
+
+# Local outputs and tooling
+dist/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+test-results/
+portfolio-package-*/
